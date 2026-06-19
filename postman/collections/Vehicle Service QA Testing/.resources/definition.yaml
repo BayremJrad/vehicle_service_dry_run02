@@ -1,0 +1,5 @@
+$kind: collection
+name: Vehicle Service QA Testing
+variables:
+  baseUrl: "{{baseUrl}}"
+  vehicleId: ""
