@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vehicle_service_collection_sdk"
+version = "1.0.0"
+description = """## Vehicle Service Collection\n\nThis collection covers the core CRUD operations for the **Vehicle Service API**, allowing you to manage a fleet of vehicle records. Each vehicle is identified by a unique ID, and all requests and responses use JSON.\n\n### Endpoints\n\n| Method | Endpoint | Description |\n|--------|----------|-------------|\n| `POST` | `/vehicles` | Create a new vehicle record |\n| `GET` | `/vehicles` | Retrieve a list of all vehicles |\n| `GET` | `/vehicles/:id` | Retrieve a single vehicle by ID |\n| `PATCH` | `/vehicles/:id` | Update an existing vehicle by ID |\n| `DELETE` | `/vehicles/:id` | Delete a vehicle by ID |\n\n### Base URL\n\nAll requests use the `{{baseUrl}}` environment variable as the base URL. Make sure the **Mock environment** is selected and that `baseUrl` is set before sending requests.\n\n### Authentication\n\nThis collection uses an **API Key** (`X-API-Key`) for authentication, configured at the collection level and inherited by all requests."""
+readme = "PyPI_README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0",
+    "pydantic>=2.0.0,<3.0.0"
+]

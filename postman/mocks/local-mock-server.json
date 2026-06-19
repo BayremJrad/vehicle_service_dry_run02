@@ -1,0 +1,15 @@
+{
+  "id": "019ee088-ab7a-758b-a12a-88e5031c9e69",
+  "version": 1,
+  "name": "Local Mock Server",
+  "slug": "new-mock-48087",
+  "isPrivate": false,
+  "protocol": "http",
+  "port": 4500,
+  "mockSrc": "./local-mock-server.js",
+  "autoRestartOnChange": true,
+  "logging": {
+    "level": "verbose",
+    "showBody": true
+  }
+}

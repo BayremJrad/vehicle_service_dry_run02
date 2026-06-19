@@ -1,0 +1,12 @@
+owner: "56033874"
+team: "18818949"
+lastUpdatedBy: "56033874"
+lastRevision: 1781880203000
+name: Mock environment
+color: null
+values:
+  - key: baseUrl
+    value: https://bb993808-798c-4297-a9ba-54fb9aee49c6.mock.pstmn.io
+    enabled: true
+createdAt: 2026-06-19T14:43:05.000Z
+updatedAt: 2026-06-19T14:43:23.000Z

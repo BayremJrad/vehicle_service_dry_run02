@@ -1,0 +1,31 @@
+$kind: collection
+description: |-
+  ## Vehicle Service Collection
+
+  This collection covers the core CRUD operations for the **Vehicle Service API**, allowing you to manage a fleet of vehicle records. Each vehicle is identified by a unique ID, and all requests and responses use JSON.
+
+  ### Endpoints
+
+  | Method | Endpoint | Description |
+  |--------|----------|-------------|
+  | `POST` | `/vehicles` | Create a new vehicle record |
+  | `GET` | `/vehicles` | Retrieve a list of all vehicles |
+  | `GET` | `/vehicles/:id` | Retrieve a single vehicle by ID |
+  | `PATCH` | `/vehicles/:id` | Update an existing vehicle by ID |
+  | `DELETE` | `/vehicles/:id` | Delete a vehicle by ID |
+
+  ### Base URL
+
+  All requests use the `{{baseUrl}}` environment variable as the base URL. Make sure the **Mock environment** is selected and that `baseUrl` is set before sending requests.
+
+  ### Authentication
+
+  This collection uses an **API Key** (`X-API-Key`) for authentication, configured at the collection level and inherited by all requests.
+variables:
+  baseUrl: "{{baseUrl}}"
+auth:
+  - id: 0c4372b0-8394-49d9-a948-a9f152e01be1
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key

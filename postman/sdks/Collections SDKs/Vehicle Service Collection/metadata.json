@@ -1,0 +1,48 @@
+{
+  "entityId": "Ca833dcB5D86f53aA8BBbfA5",
+  "entityType": "collections",
+  "buildId": 11569,
+  "createdAt": "2026-06-19T16:12:54.082Z",
+  "downloads": [
+    {
+      "language": "python",
+      "status": "success",
+      "createdAt": "2026-06-19T16:12:54.091Z",
+      "link": "https://us-prod-sdk-gen-api-code-gen-uploads.s3.us-east-1.amazonaws.com/8bf0d10e-9019-4174-9901-a752b22064e6/vehicle-service-collection-sdk-python-1.0.0.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LJBU7HGKTUAEQ%2F20260619%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260619T161259Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIFDt1LwQTjfUMHiqDK7KXFXrkg6wCJkjeH6iMzmxEebYAiEAlHZS0G%2FGb6zXjJvIg76F%2FWFies5iP53%2BjTkT0nuD4EsqnAUIwf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjM2NTIxNTgiDHTvlRyxpF03KMzumCrwBHBBzTnd0BsI3PHj4TnM0BoPDwBAqscNVWKIOBhGiYmqlhlyI6YuWzPElyZtBNI5Z4n%2BGpOT%2FdmYeqMUerX83QMrhGiG%2BCEPJNEhLl4bqqwL8Iel5t5KYzxt%2F%2FNnN7KlOA%2FmeuGi4HqZzdTDrw8FRoDfCBZajImpt6tJcvWUEcIO6d%2BwlSU0RKmk023FjUx6VHJkiSVjbJh703INBwNoSjyuQ5JtPA%2FPhQss2MIkXFVvae%2BDScEH7BkmM7JzULhmbzTNmm2cC5Xqu94TsVa9qVA40lcM%2FeqKJORNDaF35g9ceJGL1pBXvN3tw9D7sIDNvwt%2ByYrwSq8fLekut1od5T1RCIwDXcOQyqS0GoGvUPcw9J5UFX2nSpuYtfKCK7JMYyXAbrd2IIzDHCy%2B9LhfIUhoUew5qqQJiCihY7iuR5J0JhZtvr1%2BDKgVotDu1g6xTtwZIDjYNpPgAG3mhjLFRQpH1OmSI6frKcE9mXiHTu6gVZuzFWDKlw4snvrp%2B27V%2B58AapWVcrkF6DBWNH6VCzRcUXW22mOpMNB04tMKbXZh%2FonKeESdT%2B9hVJPyYJOIYnLg5hBsh1aM11hMtN%2FdUj7NDkOLMlVrP0ssleOF3mwJ2GGh00aNAM0Q2e0atA634K5AWVfeq%2FZptJGZ14hiEEICJ37L%2Fyrdm2WnxM9XADCEVUZXR%2FDJbeOtnD6Mp4ZAXdgq2tLsMx5KcB5wPi798VA%2Bwo3NmNvxHCqXEAFSm8YWIKbFCJdiAcFjglDonObSRDEbpLGd0UadNEDI9SGxBHnJRo8hBufyw9HXvSP%2BDt%2FXGqNx3AzpNeOXT9PZEopD1TDDy9XRBjqZAa6URtXnAMP2SVwfpKEazL4Su0xHRq7Jbr7YDN9mGitRx9tj3IHBxzl0e%2B1fg5BSfUMKw2S4zhfLpJOc7ffTCsUtRn5yLJrtqmePvMBWvID2F8cP0K9bXqi%2F2SK43ekL2pd6AuzPh9U%2F2xBtRtlW0qTxpIfW7weQ9iwSnx1AWV9UTRBC5nZSfrUE518fBCVesPoSnMYW7vejNQ%3D%3D&X-Amz-Signature=2c7c08b64a75a1b0bf87d29e07ae95576bf7479c39a5a978f2e50b08ed7d066b&X-Amz-SignedHeaders=host&x-id=GetObject",
+      "contentHash": "c2dc3b1452f00026659828f56f336d589b68d14773baff8fe184c0999ef08bd7",
+      "logs": [
+        {
+          "message": "Request \"Create a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Create a vehicle",
+          "createdAt": "2026-06-19T16:12:58.322Z"
+        },
+        {
+          "message": "Request \"Retrieve a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Retrieve a vehicle",
+          "createdAt": "2026-06-19T16:12:58.322Z"
+        },
+        {
+          "message": "Request \"Update a collection\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Update a collection",
+          "createdAt": "2026-06-19T16:12:58.322Z"
+        },
+        {
+          "message": "Request \"Delete a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Delete a vehicle",
+          "createdAt": "2026-06-19T16:12:58.322Z"
+        },
+        {
+          "message": "Request \"Get all vehicles\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Get all vehicles",
+          "createdAt": "2026-06-19T16:12:58.322Z"
+        }
+      ]
+    }
+  ],
+  "sdkName": "vehicle-service-collection-sdk"
+}
